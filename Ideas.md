@@ -53,7 +53,7 @@ It provides users to upload their chatbots model file. It also lists down curren
 ### Technologies
 
 - golang
-- angularjs
+- angularjs/reactjs
 
 ## Project 3: Sathi - Android App
 
@@ -73,4 +73,4 @@ We are building a jar file to provide plugins for android apps that extend our c
 - android studio
 - java
 - xml
-- js
+- javascript
