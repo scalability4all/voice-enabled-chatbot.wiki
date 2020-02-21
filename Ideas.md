@@ -55,7 +55,7 @@ It provides users to upload their chatbots model file. It also lists down curren
 - golang
 - angularjs/reactjs
 
-## Project 3: Sathi - Android App
+## Project 3: Android App (Frontend)
 
 We are building a jar file to provide plugins for android apps that extend our chatbot support in their applications. It allows app to have built-in built-in voice enabled support for their customers.
 
