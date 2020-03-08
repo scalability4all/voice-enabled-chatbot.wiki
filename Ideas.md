@@ -1,7 +1,7 @@
 # Project descriptions
 
 
-## Project 1: Voice Enabled Chatbot
+## Phase 1: Voice Enabled Chatbot
 Implementing a voice enabled chatbot which converses with a user via their voice in natural language. The user should be able to interact with the application like a voice assistant and appropriate responses should be returned by the application (also through voice). The number of topics to converse upon will be fixed however the user should be able to converse through natural language.
 
 ### Objectives
@@ -29,14 +29,14 @@ f) We will also extend it to create plugin for companies requiring chatbot. They
 
 ### Mentors
 - @satyam.mittal
-- @ashwinpathak20
+- @phpduke
 
 ### Technologies
 - python
 - nlp
 - machine-learning
 
-## Project 2: Chatbot Sharing Dashboard
+## Phase 2: Chatbot Sharing Dashboard
 
 It provides users to upload their chatbots model file. It also lists down current chatbots available on the platform to download. We have various feature requests built on integrating various chatbots and providing a platform to run chatbots.
 
@@ -48,14 +48,14 @@ It provides users to upload their chatbots model file. It also lists down curren
 
 ### Mentors
 
-- @phpduke
+- @satyam.mittal
 
 ### Technologies
 
 - golang
 - angularjs/reactjs
 
-## Project 3: Android App (Frontend)
+## Phase 3: Android Support APK (Frontend)
 
 We are building a jar file to provide plugins for android apps that extend our chatbot support in their applications. It allows app to have built-in built-in voice enabled support for their customers.
 
@@ -67,6 +67,7 @@ We are building a jar file to provide plugins for android apps that extend our c
 ### Mentors
 
 - @satyam.mittal
+- @phpduke
 
 ### Technologies
 
